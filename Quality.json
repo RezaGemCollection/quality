@@ -1,0 +1,119 @@
+{
+  "bead_quality_grades": [
+    {
+      "grade": "AAAA",
+      "description": "Exceptional, flawless quality. Extremely vivid and uniform color, perfect clarity, smooth surface, brilliant luster. Rare and top-tier beads.",
+      "rating": 10
+    },
+    {
+      "grade": "AAA/AAAA",
+      "description": "Between AAA and AAAA. Nearly flawless beads approaching super-premium quality, with minimal or no imperfections.",
+      "rating": 9.5
+    },
+    {
+      "grade": "AAA",
+      "description": "Exceptional quality. Vivid, uniform color, excellent clarity, flawless or near-perfect surface, high luster. Top-tier beads.",
+      "rating": 9
+    },
+    {
+      "grade": "AA/AAA",
+      "description": "Between AA and AAA. Very high quality with minor imperfections or slightly less vivid color. Almost top-tier.",
+      "rating": 8.5
+    },
+    {
+      "grade": "AA",
+      "description": "High quality. Strong, consistent color, minor inclusions or slight surface flaws, very good luster.",
+      "rating": 8
+    },
+    {
+      "grade": "A/AA",
+      "description": "Between A and AA. Good quality bead approaching high quality, minor inclusions, slight variation in color.",
+      "rating": 7.5
+    },
+    {
+      "grade": "AB / A/B",
+      "description": "Between A and B. Slightly better than B but not fully A quality. Minor imperfections or slight color variation.",
+      "rating": 6.5
+    },
+    {
+      "grade": "A",
+      "description": "Good quality. Noticeable minor inclusions, small surface flaws, color may have slight variation, decent luster.",
+      "rating": 6
+    },
+    {
+      "grade": "B/C",
+      "description": "Between B and C. Lower quality bead with noticeable flaws, color inconsistency, or inclusions, better than outright C.",
+      "rating": 4.5
+    },
+    {
+      "grade": "B",
+      "description": "Fair quality. Noticeable inclusions, uneven color, or surface blemishes, lower luster.",
+      "rating": 4
+    },
+    {
+      "grade": "C",
+      "description": "Low quality. Significant imperfections, poor color uniformity, surface defects, dull appearance.",
+      "rating": 3
+    },
+    {
+      "grade": "D",
+      "description": "Poor quality. Major flaws, very uneven color, low luster, unsuitable for high-quality jewelry.",
+      "rating": 1
+    },
+    {
+      "grade": "Pearl AAAA",
+      "description": "Super-premium pearl. Perfect roundness, highest luster, flawless surface, uniform rich color. Extremely rare.",
+      "rating": 10
+    },
+    {
+      "grade": "Pearl AAA/AAAA",
+      "description": "Between AAA and AAAA. Almost flawless pearl, approaching super-premium quality.",
+      "rating": 9.5
+    },
+    {
+      "grade": "Pearl AAA",
+      "description": "Top-tier pearl. High luster, near-perfect roundness, minimal blemishes, uniform color.",
+      "rating": 9
+    },
+    {
+      "grade": "Pearl AA/AAA",
+      "description": "Between AA and AAA. Very high quality pearl with minor imperfections.",
+      "rating": 8.5
+    },
+    {
+      "grade": "Pearl AA",
+      "description": "High-quality pearl with good luster, slight imperfections, minor color variations.",
+      "rating": 8
+    },
+    {
+      "grade": "Pearl A/AA",
+      "description": "Between A and AA. Good-quality pearl approaching high quality.",
+      "rating": 7.5
+    },
+    {
+      "grade": "Pearl A",
+      "description": "Good-quality pearl with noticeable imperfections and slightly dull luster.",
+      "rating": 6
+    },
+    {
+      "grade": "Pearl B/C",
+      "description": "Between B and C. Fair-quality pearl with noticeable flaws, better than outright C.",
+      "rating": 4.5
+    },
+    {
+      "grade": "Pearl B",
+      "description": "Fair-quality pearl. Obvious imperfections, duller luster.",
+      "rating": 4
+    },
+    {
+      "grade": "Pearl C",
+      "description": "Low-quality pearl with significant blemishes, poor luster.",
+      "rating": 3
+    },
+    {
+      "grade": "Pearl D",
+      "description": "Poor-quality pearl with major defects, uneven shape, low luster.",
+      "rating": 1
+    }
+  ]
+}
